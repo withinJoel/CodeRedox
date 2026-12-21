@@ -177,6 +177,8 @@ Its differentiator is the evidence-to-repair-to-proof loop: a local scan informs
 
 ## Architecture
 
+See the [developer guide](docs/development.md) for the scan lifecycle, cache behavior, repair workflow, and steps to add a check. Coding assistants share [AGENTS.md](AGENTS.md).
+
 ```text
 Electron renderer
   └─ Context-isolated preload IPC bridge
